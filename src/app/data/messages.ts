@@ -23,15 +23,16 @@ export const SUCCESS_MESSAGES = {
 
 /* ---- WISH MESSAGES ---- */
 export const WISH_MESSAGES = [
-  "One year older, ten times hotter.. ",
+  "Dear Awal ,,my first gift to you One year older, ten times hotter.. ",
   "May all your delulu come trululu.. ",
-  "Have a purrfect ♪(^∇^*) birthday.. ",
+  "Have a blissful birthday and a wonderful year ahead.. ",
   "A million extra wishes to you!.. ",
   "You are a limited edition with unlimited potential.. ",
-  "You are flippin' awesome.. ",
-  "Wishing you a rizzful year ahead.. ",
+  "You are my amazing Habibi  foreverr.. ",
+  "Wishing you an amazing  year ahead.. ",
   "Roses are red, skies are blue.. I just wanna say Happy Birthday to you <3...",
-  "Hope your birthday lights up with dreams and stars...",
+  " I love doing life with you,,from dodoyo .",
+  " My first gift theres more to come ----XOXO .",
 ];
 // Deprecated: do not export a component from data file. Keep data exports only.
 
